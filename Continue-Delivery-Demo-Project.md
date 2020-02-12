@@ -8,6 +8,6 @@ This project intents to achieve a basic CI procedure step by step. Each step is 
 
 As a ameture, I will start with a plan written in docs/version_plan.xlsx, although this part should also be included in the CI procedure. To compensate for this, the version of the plan is maintained in the document itself.
 
-The main computer language of the source code is C/C++. The first goal is to setup a local procedure to build, test and release the binary file into an unix-like system via a windows computer. Serveral third-party tools will be use, Docker, CMake and gtest.
+The main computer language of the source code is C/C++. The first goal is to setup a local procedure to build, test and release the binary file into an unix-like system via a windows computer. Serveral third-party tools will be used like Docker, CMake and gtest.
 
 Wish a good luck to me.
